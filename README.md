@@ -16,3 +16,4 @@
 # outlier handle -> https://github.com/adas754/mle/blob/main/outlier_updated.ipynb
 # transformation -> https://github.com/adas754/mle/blob/main/boxcox.ipynb
 # Xgboost -> https://github.com/adas754/mle/blob/main/XGBoost_Classification.pptx
+# https://github.com/adas754/mle/blob/main/svr_car_price.ipynb -> svr practical
