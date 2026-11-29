@@ -17,3 +17,4 @@
 # transformation -> https://github.com/adas754/mle/blob/main/boxcox.ipynb
 # Xgboost -> https://github.com/adas754/mle/blob/main/XGBoost_Classification.pptx
 # https://github.com/adas754/mle/blob/main/svr_car_price.ipynb -> svr practical
+# https://github.com/adas754/mle/blob/main/Naive_Bayes_Algorithm.ipynb -> nb
